@@ -27,7 +27,10 @@ Hey, I'm **Abhishek Dutta (Inano)** – a video editor and music producer who bu
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,css,js,nodejs,git,github,vercel,ai,ps,pr" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=react,vite,css,js,nodejs,git,github,vercel" alt="Skills" />
+  <br/>
+  <img src="https://img.shields.io/badge/FL_Studio-FFD200?style=for-the-badge&logo=flstudio&logoColor=black" alt="FL Studio"/>
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Premiere Pro"/>
 </p>
 
 ---
