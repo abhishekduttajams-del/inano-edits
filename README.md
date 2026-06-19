@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFD200&height=120&section=header&text=Inano&fontSize=60&fontColor=000000&animation=twinkling" alt="Banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FFD200&center=true&vCenter=true&width=600&lines=🎬+Video+Editor;🎵+Music+Producer;✨+Creative+Technologist" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFD200&height=120&section=header&text=✨+Inano+✨&fontSize=60&fontColor=000000&animation=twinkling" alt="Banner" />
 </p>
 
 <p align="center">
